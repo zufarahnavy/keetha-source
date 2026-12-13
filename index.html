@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keetha Chocolate — Cokelat Artisanal ala Jepang di Jember</title>
+<meta name="description" content="Nama chocolate ala Jepang bersertifikat halal: ganache selembut sutra dari cokelat couverture premium dan krim segar, dibuat batch kecil setiap hari di Gunung Batu, Jember. Mulai Rp 95.000.">
+<meta name="theme-color" content="#1A0508">
+<meta property="og:title" content="Keetha Chocolate — Cokelat Artisanal ala Jepang di Jember">
+<meta property="og:description" content="Lumer dalam satu gigitan, dikenang jauh lebih lama. Brand cokelat premium pertama di Jember.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/store.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235A0C17'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23E3C071' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/cormorant-garamond-wght.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/plus-jakarta-sans-wght.woff2">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body class="grain vignette">
+<div id="progress"></div>
+
+<!-- ══════════════════════ ANNOUNCEMENT BAR ══════════════════════ -->
+<div id="topbar" class="relative z-[70] text-cream">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-center gap-x-3 gap-y-1 flex-wrap text-center">
+    <span class="eyebrow text-[.6rem] sm:text-[.66rem] text-goldlt">Promo 12.12</span>
+    <span class="hidden sm:inline h-3 w-px bg-goldlt/30"></span>
+    <span class="text-[.78rem] sm:text-[.83rem] font-medium">Diskon hingga <b class="text-goldlt">25%</b><span class="hidden sm:inline"> · 12–22 Desember 2026</span></span>
+    <span class="hidden md:inline h-3 w-px bg-goldlt/30"></span>
+    <span id="countdown" class="hidden md:inline text-[.83rem] font-semibold tabular-nums text-goldlt">—</span>
+  </div>
+  <button id="closeBar" aria-label="Tutup pengumuman"
+    class="absolute right-3 top-1/2 -translate-y-1/2 opacity-60 hover:opacity-100 transition p-1">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+</div>
+
+<!-- ══════════════════════ NAVBAR ══════════════════════ -->
+<header id="nav" class="sticky top-0 z-[80] py-3.5">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-6">
+
+    <!-- Logo -->
+    <a href="#hero" class="flex-shrink-0" aria-label="Keetha Chocolate — beranda">
+      <svg width="186" height="44" viewBox="0 0 330 78" fill="none" aria-label="Keetha Chocolate">
+        <defs>
+          <linearGradient id="gold1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FBEBC0"/><stop offset="30%" stop-color="#E3C071"/>
+            <stop offset="58%" stop-color="#C8A04B"/><stop offset="100%" stop-color="#9C7128"/>
+          </linearGradient>
+        </defs>
+        <!-- mark -->
+        <text x="2" y="58" font-family="Cinzel,Georgia,serif" font-size="62" font-weight="600" fill="url(#gold1)">K</text>
+        <g fill="url(#gold1)" transform="translate(41,45) rotate(16)">
+          <path d="M0,-14 C5,-11 6.7,-4.6 6.7,0 C6.7,5.8 4.2,11.4 0,14.4 C-4.2,11.4 -6.7,5.8 -6.7,0 C-6.7,-4.6 -5,-11 0,-14 Z"/>
+          <g stroke="#4E0A14" stroke-width=".9" opacity=".45" fill="none">
+            <path d="M-3.3,-9.8 C-3.8,-3.2 -3.8,4.2 -3.3,10.2"/><path d="M0,-12.4 L0,12.8"/><path d="M3.3,-9.8 C3.8,-3.2 3.8,4.2 3.3,10.2"/>
+          </g>
+        </g>
+        <g fill="url(#gold1)" transform="translate(45,31) rotate(-27) scale(.86)">
+          <path d="M0,0 C11,-7.4 27,-9.4 43,-5.6 C29,-.6 12,3.8 0,0 Z"/>
+          <path d="M0,0 C14,-2.4 29,-4.6 43,-5.6" stroke="#4E0A14" stroke-width=".8" opacity=".4" fill="none"/>
+        </g>
+        <g fill="url(#gold1)" transform="translate(48,51) rotate(13) scale(.78)">
+          <path d="M0,0 C11,-7.4 27,-9.4 43,-5.6 C29,-.6 12,3.8 0,0 Z"/>
+          <path d="M0,0 C14,-2.4 29,-4.6 43,-5.6" stroke="#4E0A14" stroke-width=".8" opacity=".4" fill="none"/>
+        </g>
+        <!-- divider -->
+        <path d="M108,15 L108,62" stroke="url(#gold1)" stroke-width="1" opacity=".38"/>
+        <!-- wordmark -->
+        <text x="124" y="41" font-family="Cinzel,Georgia,serif" font-size="27" font-weight="600"
+              letter-spacing="6.4" fill="url(#gold1)">KEETHA</text>
+        <text x="127" y="59" font-family="Cinzel,Georgia,serif" font-size="9.4" font-weight="400"
+              letter-spacing="7.6" fill="url(#gold1)" opacity=".9">CHOCOLATE</text>
+      </svg>
+    </a>
+
+    <!-- Desktop links -->
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="#cerita"   class="navlink">Cerita Kami</a>
+      <a href="#keunggulan" class="navlink">Keunggulan</a>
+      <a href="#halal"    class="navlink">Halal</a>
+      <a href="#koleksi"  class="navlink">Harga</a>
+      <a href="#butik"    class="navlink">Butik</a>
+      <a href="#faq"      class="navlink">FAQ</a>
+      <!-- GANTI: URL Blogger kamu -->
+      <a href="https://keethachocolate.blogspot.com" target="_blank" rel="noopener" class="navlink">Blog</a>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <a href="#pesan" class="btn btn-gold hidden sm:inline-flex !py-2.5 !px-6 !text-[.82rem]">
+        Pesan Sekarang
+      </a>
+      <button id="burger" class="lg:hidden w-11 h-11 grid place-items-center rounded-full border border-gold/30 text-goldlt"
+              aria-label="Buka menu" aria-expanded="false">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile drawer -->
+<div id="scrim" class="fixed inset-0 bg-ink/70 backdrop-blur-sm z-[89] opacity-0 pointer-events-none transition-opacity duration-500"></div>
+<aside id="drawer" class="fixed top-0 right-0 bottom-0 w-[82%] max-w-sm z-[90] bg-gradient-to-b from-night to-ink border-l border-gold/20 p-7 flex flex-col">
+  <div class="flex justify-end">
+    <button id="closeDrawer" class="w-11 h-11 grid place-items-center rounded-full border border-gold/30 text-goldlt" aria-label="Tutup menu">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="mt-8 flex flex-col gap-1">
+    <a href="#cerita"     class="font-display text-3xl py-3 border-b border-gold/10" style="transition-delay:.06s">Cerita Kami</a>
+    <a href="#keunggulan" class="font-display text-3xl py-3 border-b border-gold/10" style="transition-delay:.12s">Keunggulan</a>
+    <a href="#halal"      class="font-display text-3xl py-3 border-b border-gold/10" style="transition-delay:.18s">Halal</a>
+    <a href="#koleksi"    class="font-display text-3xl py-3 border-b border-gold/10" style="transition-delay:.21s">Harga</a>
+    <a href="#butik"      class="font-display text-3xl py-3 border-b border-gold/10" style="transition-delay:.24s">Butik</a>
+    <a href="#faq"        class="font-display text-3xl py-3 border-b border-gold/10" style="transition-delay:.30s">FAQ</a>
+    <a href="https://keethachocolate.blogspot.com" target="_blank" rel="noopener" class="font-display text-3xl py-3 border-b border-gold/10" style="transition-delay:.36s">Blog</a>
+  </nav>
+  <a href="#pesan" class="btn btn-gold mt-auto w-full">Pesan Sekarang</a>
+</aside>
+
+<!-- ══════════════════════ HERO ══════════════════════ -->
+<section id="hero" class="sec relative overflow-hidden pt-8 sm:pt-11 pb-16 lg:pb-20">
+  <!-- backdrop -->
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute inset-0 bg-[radial-gradient(85%_65%_at_78%_2%,rgba(110,18,32,.42),transparent_58%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(42%_42%_at_72%_52%,rgba(8,1,3,.72),transparent_72%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(60%_50%_at_18%_80%,rgba(200,160,75,.11),transparent_70%)]"></div>
+    <div class="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-ink to-transparent"></div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.02fr_.98fr] gap-y-14 gap-x-10 items-center">
+
+    <!-- Copy -->
+    <div class="relative z-10 text-center lg:text-left">
+      <div class="inline-flex items-center gap-2.5 rounded-full glass px-4 py-2 mb-6 wm" style="--d:80ms">
+        <span>
+          <span class="w-1.5 h-1.5 rounded-full bg-gold inline-block animate-pulse"></span>
+          <span class="eyebrow text-[.6rem] text-goldlt ml-1.5">Brand cokelat premium pertama di Jember</span>
+        </span>
+      </div>
+
+      <h1 class="h-xl mb-5">
+        <span class="wm" style="--d:140ms"><span>Lumer dalam</span></span>
+        <span class="wm" style="--d:210ms"><span>satu gigitan,</span></span><br>
+        <span class="wm" style="--d:290ms"><span class="gold-text italic font-light">dikenang</span></span>
+        <span class="wm" style="--d:360ms"><span class="gold-text italic font-light">jauh lebih lama.</span></span>
+      </h1>
+
+      <p class="lede max-w-xl mx-auto lg:mx-0 mb-7 reveal" style="--d:460ms">
+        <em class="not-italic t-fg font-normal">Nama chocolate</em> ala Jepang — ganache selembut sutra dari
+        cokelat couverture premium dan krim segar, dibuat dalam batch kecil setiap hari
+        di Gunung Batu, Jember. Dingin di tangan, lumer di suhu tubuh.
+      </p>
+
+      <div class="flex flex-wrap gap-3.5 justify-center lg:justify-start mb-7 reveal" style="--d:560ms">
+        <a href="#pesan" class="btn btn-gold magnetic">
+          Pesan Sekarang
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#koleksi" class="btn btn-ghost magnetic">Lihat Koleksi</a>
+      </div>
+
+      <!-- social proof -->
+      <div class="flex items-center gap-5 justify-center lg:justify-start reveal" style="--d:650ms">
+        <div class="text-left">
+          <div class="flex gap-0.5 text-gold" aria-label="Rating 4,9 dari 5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+          </div>
+          <!-- GANTI: angka sesuai data asli -->
+          <p class="text-[.78rem] t-muted mt-1">4,9/5 · <b class="t-fg">500+ box</b> sejak soft opening</p>
+        </div>
+        <span class="hidden sm:flex items-center gap-2.5 pl-5 border-l border-gold/20">
+          <img src="assets/halal-mark.png" alt="" aria-hidden="true" class="w-[26px] h-auto bg-white rounded-[4px] p-[3px]">
+          <span class="text-[.74rem] t-soft leading-tight">Bersertifikat<br><b class="t-muted">Halal BPJPH</b></span>
+        </span>
+      </div>
+    </div>
+
+    <!-- 3D stage -->
+    <div class="relative reveal-s" style="--d:300ms">
+      <div class="stage" id="stage">
+        <div class="stage-glow"></div>
+
+        <div class="rig" id="rig">
+          <div class="shadow-pad"></div>
+
+          <div class="float">
+            <div class="box">
+              <!-- outer walls -->
+              <div class="face w-out f-front"></div>
+              <div class="face w-out f-back"></div>
+              <div class="face w-out f-left"></div>
+              <div class="face w-out f-right"></div>
+              <div class="face b-floor"></div>
+              <!-- inner walls -->
+              <div class="face w-in i-back"></div>
+              <div class="face w-in i-left"></div>
+              <div class="face w-in i-right"></div>
+
+              <!-- tray -->
+              <div class="tray">
+                <div class="t-floor"></div>
+                <div class="face t-wall t-f"></div>
+                <div class="face t-wall t-b"></div>
+                <div class="face t-wall t-l"></div>
+                <div class="face t-wall t-r"></div>
+                <div class="choc">
+                  <i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i>
+                  <i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i>
+                  <i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i>
+                  <i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i>
+                  <i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i><i class="pc"></i>
+                </div>
+              </div>
+
+              <!-- lid -->
+              <div class="lid">
+                <div class="l-top">
+                  <svg width="172" height="150" viewBox="0 0 172 150" fill="none" aria-hidden="true"
+                       style="filter:drop-shadow(0 2px 4px rgba(0,0,0,.6))">
+                    <defs>
+                      <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#FDF1CE"/><stop offset="32%" stop-color="#E7C77C"/>
+                        <stop offset="62%" stop-color="#C8A04B"/><stop offset="100%" stop-color="#8E6522"/>
+                      </linearGradient>
+                    </defs>
+                    <text x="34" y="78" font-family="Cinzel,Georgia,serif" font-size="80" font-weight="600" fill="url(#gold2)">K</text>
+                    <g fill="url(#gold2)" transform="translate(84,60) rotate(16)">
+                      <path d="M0,-18 C6.4,-14 8.6,-5.8 8.6,0 C8.6,7.4 5.4,14.6 0,18.4 C-5.4,14.6 -8.6,7.4 -8.6,0 C-8.6,-5.8 -6.4,-14 0,-18 Z"/>
+                      <g stroke="#4E0A14" stroke-width="1.1" opacity=".45" fill="none">
+                        <path d="M-4.2,-12.6 C-4.8,-4 -4.8,5.4 -4.2,13"/><path d="M0,-16 L0,16.4"/><path d="M4.2,-12.6 C4.8,-4 4.8,5.4 4.2,13"/>
+                      </g>
+                    </g>
+                    <g fill="url(#gold2)" transform="translate(89,42) rotate(-27)">
+                      <path d="M0,0 C11,-7.4 27,-9.4 43,-5.6 C29,-.6 12,3.8 0,0 Z"/>
+                    </g>
+                    <g fill="url(#gold2)" transform="translate(93,68) rotate(13) scale(.9)">
+                      <path d="M0,0 C11,-7.4 27,-9.4 43,-5.6 C29,-.6 12,3.8 0,0 Z"/>
+                    </g>
+                    <text x="12" y="116" font-family="Cinzel,Georgia,serif" font-size="25" font-weight="600"
+                          letter-spacing="6.6" fill="url(#gold2)">KEETHA</text>
+                    <text x="18" y="134" font-family="Cinzel,Georgia,serif" font-size="9" font-weight="400"
+                          letter-spacing="7.4" fill="url(#gold2)" opacity=".88">CHOCOLATE</text>
+                  </svg>
+                </div>
+                <div class="face l-side l-f"></div>
+                <div class="face l-side l-b"></div>
+                <div class="face l-side l-l"></div>
+                <div class="face l-side l-r"></div>
+              </div>
+            </div>
+
+            <!-- floating pieces -->
+            <div class="piece p1"><i class="f top"></i><i class="f front"></i><i class="f right"></i></div>
+            <div class="piece m p2"><i class="f top"></i><i class="f front"></i><i class="f right"></i></div>
+            <div class="piece p3"><i class="f top"></i><i class="f front"></i><i class="f right"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- floating price chip -->
+      <div class="mt-3 mx-auto w-fit lg:absolute lg:-bottom-2 lg:right-2 lg:mt-0
+                  glass rounded-2xl px-5 py-3.5 flex items-center gap-3.5 whitespace-nowrap reveal" style="--d:800ms">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-gold to-golddk grid place-items-center text-ink">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg>
+        </span>
+        <div class="leading-tight">
+          <p class="text-[.64rem] uppercase tracking-[.2em] t-gold">Mulai dari</p>
+          <p class="font-display text-2xl t-fg">Rp 95.000</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ══════════════════════ MARQUEE ══════════════════════ -->
+<div class="relative py-5 border-y border-gold/14 bg-gradient-to-r from-ink via-night to-ink overflow-hidden">
+  <div class="marquee gap-0">
+    <div class="flex items-center shrink-0">
+      <span class="mq">Dibuat segar setiap hari</span><span class="dot"></span>
+      <span class="mq">Bersertifikat halal BPJPH</span><span class="dot"></span>
+      <span class="mq">Couverture premium</span><span class="dot"></span>
+      <span class="mq">Batch kecil &amp; terbatas</span><span class="dot"></span>
+      <span class="mq">Tanpa pengawet</span><span class="dot"></span>
+      <span class="mq">Pertama di Jember</span><span class="dot"></span>
+    </div>
+    <div class="flex items-center shrink-0" aria-hidden="true">
+      <span class="mq">Dibuat segar setiap hari</span><span class="dot"></span>
+      <span class="mq">Bersertifikat halal BPJPH</span><span class="dot"></span>
+      <span class="mq">Couverture premium</span><span class="dot"></span>
+      <span class="mq">Batch kecil &amp; terbatas</span><span class="dot"></span>
+      <span class="mq">Tanpa pengawet</span><span class="dot"></span>
+      <span class="mq">Pertama di Jember</span><span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════ PROBLEM / PAS ══════════════════════ -->
+<section class="sec theme-light py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto text-center mb-16">
+      <p class="eyebrow t-gold mb-5 reveal">Masalahnya</p>
+      <h2 class="h-lg mb-6 reveal" style="--d:90ms">
+        Kenapa hadiah cokelat sering<br class="hidden sm:block"> berakhir <span class="italic gold-text">biasa saja?</span>
+      </h2>
+      <p class="lede reveal" style="--d:170ms">
+        Anda ingin memberi kesan. Tapi sebagian besar cokelat di pasaran dibuat
+        untuk tahan lama di rak, bukan untuk dikenang.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      <article class="card pain p-8 reveal" style="--d:60ms">
+        <span class="ico pain-ico">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+        </span>
+        <h3 class="h-md mb-3">Manis yang berlebihan</h3>
+        <p class="text-[.93rem] leading-relaxed t-muted">
+          Gula tinggi dan lemak nabati membuat cokelat terasa enak di gigitan pertama,
+          lalu membosankan di gigitan ketiga.
+        </p>
+      </article>
+
+      <article class="card pain p-8 reveal" style="--d:150ms">
+        <span class="ico pain-ico">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7"/></svg>
+        </span>
+        <h3 class="h-md mb-3">Kemasan tanpa momen</h3>
+        <p class="text-[.93rem] leading-relaxed t-muted">
+          Plastik tipis dan kotak seadanya. Dibuka sambil lalu, lalu dilupakan —
+          padahal membuka hadiah adalah separuh dari hadiahnya.
+        </p>
+      </article>
+
+      <article class="card pain p-8 reveal" style="--d:240ms">
+        <span class="ico pain-ico">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        <h3 class="h-md mb-3">Tidak punya cerita</h3>
+        <p class="text-[.93rem] leading-relaxed t-muted">
+          Oleh-oleh yang sama persis dengan yang dijual di mana saja.
+          Tidak ada satu pun alasan untuk diingat.
+        </p>
+      </article>
+    </div>
+
+    <p class="text-center mt-14 reveal" style="--d:320ms">
+      <span class="font-display text-2xl sm:text-3xl t-fg italic">
+        Keetha dibuat untuk kebalikannya.
+      </span>
+    </p>
+  </div>
+</section>
+
+<!-- ══════════════════════ CERITA / CRAFT ══════════════════════ -->
+<section id="cerita" class="sec py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 -z-10">
+    <img src="assets/texture.jpg" alt="" aria-hidden="true" class="w-full h-full object-cover opacity-[.13]" loading="lazy">
+    <div class="absolute inset-0 bg-[radial-gradient(75%_65%_at_20%_40%,rgba(78,10,20,.72),rgba(20,4,7,.95)_70%)]"></div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+
+    <!-- image collage -->
+    <div class="relative reveal-l">
+      <div class="imgwrap rounded-[26px] overflow-hidden border border-gold/16 shadow-[0_40px_90px_-40px_rgba(0,0,0,1)]">
+        <img src="assets/nama-macro.jpg" alt="Nama chocolate Keetha yang baru dipotong dan dilapisi bubuk kakao" class="duotone aspect-[4/3]" loading="lazy">
+      </div>
+      <div class="imgwrap absolute -bottom-10 -right-2 sm:right-6 w-40 sm:w-52 rounded-2xl overflow-hidden
+                  border border-gold/25 shadow-[0_30px_60px_-24px_rgba(0,0,0,1)] rotate-3">
+        <img src="assets/duo-trays.jpg" alt="Dua tray Keetha: matcha dan dark chocolate" class="aspect-[4/3]" loading="lazy">
+      </div>
+      <div class="absolute -top-5 -left-3 glass rounded-2xl px-4 py-3 rotate-[-4deg]">
+        <p class="eyebrow text-[.55rem] t-gold mb-0.5">Signature</p>
+        <p class="font-display text-xl">生チョコ <span class="t-muted text-base">Nama</span></p>
+      </div>
+    </div>
+
+    <!-- copy -->
+    <div class="reveal-r">
+      <p class="eyebrow t-gold mb-5">Cerita Kami</p>
+      <h2 class="h-lg mb-6">
+        Metode Jepang.<br>Tangan Jember.<br>
+        <span class="italic gold-text">Batch kecil setiap hari.</span>
+      </h2>
+      <p class="lede mb-8">
+        Nama chocolate lahir di Jepang sebagai cokelat yang sengaja dibuat untuk tidak awet —
+        karena isinya krim segar, bukan pengawet. Itulah kenapa teksturnya bisa selembut itu.
+        Kami membuatnya di sini, di Jember, dan mengantarnya ke etalase pada hari yang sama.
+      </p>
+
+      <ol class="space-y-6 mb-10">
+        <li class="flex gap-5 reveal" style="--d:80ms">
+          <span class="flex-none w-11 h-11 rounded-full border border-gold/35 grid place-items-center font-trajan text-gold text-sm">01</span>
+          <div>
+            <h3 class="font-display text-xl mb-1.5">Tempering perlahan</h3>
+            <p class="text-[.91rem] leading-relaxed t-muted">Couverture premium dilelehkan dan didinginkan pada suhu terkontrol agar kristal lemak kakao terbentuk sempurna — kunci kilap dan <i>snap</i> yang benar.</p>
+          </div>
+        </li>
+        <li class="flex gap-5 reveal" style="--d:160ms">
+          <span class="flex-none w-11 h-11 rounded-full border border-gold/35 grid place-items-center font-trajan text-gold text-sm">02</span>
+          <div>
+            <h3 class="font-display text-xl mb-1.5">Emulsi dengan krim segar</h3>
+            <p class="text-[.91rem] leading-relaxed t-muted">Krim dipanaskan lalu disatukan perlahan hingga ganache menjadi homogen dan mengilap seperti sutra. Tidak ada jalan pintas di tahap ini.</p>
+          </div>
+        </li>
+        <li class="flex gap-5 reveal" style="--d:240ms">
+          <span class="flex-none w-11 h-11 rounded-full border border-gold/35 grid place-items-center font-trajan text-gold text-sm">03</span>
+          <div>
+            <h3 class="font-display text-xl mb-1.5">Dipotong tangan, dilapis kakao</h3>
+            <p class="text-[.91rem] leading-relaxed t-muted">Setelah mengeras di suhu dingin, ganache dipotong satu per satu dan diselimuti bubuk kakao murni yang menyeimbangkan manisnya.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="grid grid-cols-3 gap-4">
+        <div class="glass rounded-2xl p-5 text-center reveal" style="--d:300ms">
+          <p class="font-display text-4xl gold-text" data-count="48" data-suffix="">0</p>
+          <p class="text-[.68rem] uppercase tracking-[.16em] t-soft mt-1.5">Jam ke etalase</p>
+        </div>
+        <div class="glass rounded-2xl p-5 text-center reveal" style="--d:360ms">
+          <p class="font-display text-4xl gold-text" data-count="25" data-suffix="">0</p>
+          <p class="text-[.68rem] uppercase tracking-[.16em] t-soft mt-1.5">Potong / box</p>
+        </div>
+        <div class="glass rounded-2xl p-5 text-center reveal" style="--d:420ms">
+          <p class="font-display text-4xl gold-text" data-count="0" data-prefix="" data-zero="0">0</p>
+          <p class="text-[.68rem] uppercase tracking-[.16em] t-soft mt-1.5">Pengawet</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ BENTO KEUNGGULAN ══════════════════════ -->
+<section id="keunggulan" class="sec theme-light py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl mb-14">
+      <p class="eyebrow t-gold mb-5 reveal">Keunggulan</p>
+      <h2 class="h-lg reveal" style="--d:90ms">Enam alasan Keetha<br> terasa <span class="italic gold-text">berbeda</span></h2>
+    </div>
+
+    <!-- 6 kolom; setiap kartu minimal 2 kolom supaya teks tidak pernah sempit -->
+    <div class="grid gap-4 md:grid-cols-6 md:auto-rows-[minmax(205px,auto)]">
+
+      <!-- tekstur (foto, 3x2) -->
+      <article class="card md:col-span-3 md:row-span-2 min-h-[320px] md:min-h-0 reveal" style="--d:40ms">
+        <div class="imgwrap absolute inset-0">
+          <img src="assets/texture.jpg" alt="Tekstur nama chocolate Keetha yang baru dipotong" class="duotone" loading="lazy">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/10"></div>
+        <div class="relative h-full flex flex-col justify-end card-pad">
+          <span class="eyebrow text-[.58rem] text-goldlt mb-3">Tekstur</span>
+          <h3 class="card-t !text-2xl !text-cream">Lumer di suhu tubuh</h3>
+          <p class="card-b !text-cream/70 max-w-sm">
+            Kandungan krim segar yang tinggi membuat ganache mulai meleleh tepat saat
+            menyentuh lidah — bukan saat menyentuh tangan Anda.
+          </p>
+        </div>
+      </article>
+
+      <!-- empat varian -->
+      <article class="card md:col-span-3 card-pad flex flex-col justify-center reveal" style="--d:110ms">
+        <div class="flex gap-2.5 mb-5">
+          <span class="w-11 h-11 rounded-xl shrink-0" style="background:linear-gradient(150deg,#6B4526,#3A2112)"></span>
+          <span class="w-11 h-11 rounded-xl shrink-0" style="background:linear-gradient(150deg,#8FA85C,#5C7231)"></span>
+          <span class="w-11 h-11 rounded-xl shrink-0" style="background:linear-gradient(150deg,#A3714A,#6E4426)"></span>
+          <span class="w-11 h-11 rounded-xl shrink-0" style="background:linear-gradient(150deg,#C07A3C,#8A4E1E)"></span>
+        </div>
+        <h3 class="card-t">Empat varian, satu standar</h3>
+        <p class="card-b">Dark, Matcha, Hazelnut, dan Caramel — semuanya dibuat dengan proses dan mutu yang sama.</p>
+      </article>
+
+      <!-- batch kecil -->
+      <article class="card md:col-span-3 card-pad flex flex-col justify-center reveal" style="--d:180ms">
+        <span class="ico ico-gold">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </span>
+        <h3 class="card-t">Batch kecil harian</h3>
+        <p class="card-b">Diproduksi terbatas setiap hari agar tidak pernah ada stok yang menua di etalase.</p>
+      </article>
+
+      <!-- kemasan (foto) -->
+      <article class="card md:col-span-2 min-h-[260px] reveal" style="--d:250ms">
+        <div class="imgwrap absolute inset-0">
+          <img src="assets/packaging.jpg" alt="Kemasan Keetha: box burgundy dan tote bag emas" class="duotone" loading="lazy">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/20"></div>
+        <div class="relative h-full flex flex-col justify-end card-pad">
+          <h3 class="card-t !text-cream">Kemasan yang jadi momen</h3>
+          <p class="card-b !text-cream/70">Burgundy dan emas, dibuka pelan-pelan — seperti seharusnya sebuah hadiah.</p>
+        </div>
+      </article>
+
+      <!-- pertama di jember -->
+      <article class="card md:col-span-2 card-pad flex flex-col justify-center reveal" style="--d:320ms">
+        <span class="ico ico-gold">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <h3 class="card-t">Pertama di Jember</h3>
+        <p class="card-b">Butik nama chocolate pertama di kota ini — Perumahan Gunung Batu, dekat UNMUH Jember.</p>
+      </article>
+
+      <!-- harga -->
+      <article class="card md:col-span-2 card-pad flex flex-col justify-center reveal" style="--d:390ms">
+        <span class="ico ico-gold">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg>
+        </span>
+        <h3 class="card-t">Mulai Rp 95.000</h3>
+        <p class="card-b">Harga premium yang masih masuk akal, untuk 25 potong per box ukuran reguler.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ SERTIFIKASI HALAL ══════════════════════ -->
+<section id="halal" class="sec py-20 lg:py-24 relative overflow-hidden">
+  <div class="absolute inset-0 -z-10 bg-[radial-gradient(70%_60%_at_50%_50%,rgba(78,10,20,.5),transparent_72%)]"></div>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="rounded-[28px] border border-gold/18 bg-ink/50 p-7 sm:p-10 grid lg:grid-cols-[auto_1fr] gap-9 lg:gap-12 items-center">
+
+      <!-- sertifikat -->
+      <div class="flex items-center gap-5 justify-center lg:justify-start reveal-l">
+        <div class="bg-white rounded-2xl p-4 shadow-[0_24px_50px_-24px_rgba(0,0,0,.9)]">
+          <img src="assets/halal-mark.png" alt="Logo Halal Indonesia — sertifikat ID35110085053771126" class="w-[104px] h-auto" loading="lazy">
+        </div>
+        <div class="bg-white rounded-2xl p-3 shadow-[0_24px_50px_-24px_rgba(0,0,0,.9)] hidden sm:block">
+          <img src="assets/halal-qr.png" alt="QR verifikasi sertifikat halal" class="w-[76px] h-auto" loading="lazy">
+        </div>
+      </div>
+
+      <!-- keterangan -->
+      <div class="reveal-r text-center lg:text-left">
+        <p class="eyebrow t-gold mb-4">Terverifikasi BPJPH</p>
+        <h2 class="h-md mb-4 !text-[clamp(1.5rem,2.6vw,2.2rem)]">
+          Seluruh varian Keetha <span class="italic gold-text">bersertifikat halal</span>
+        </h2>
+        <p class="card-b mb-6 max-w-2xl mx-auto lg:mx-0">
+          Diterbitkan Badan Penyelenggara Jaminan Produk Halal pada 23 November 2026,
+          berdasarkan Keputusan Komite Fatwa Produk Halal No. KF-SD-2026111787678.
+        </p>
+
+        <dl class="grid sm:grid-cols-2 gap-x-8 gap-y-4 max-w-2xl mx-auto lg:mx-0 text-left">
+          <div>
+            <dt class="text-[.68rem] uppercase tracking-[.16em] t-gold mb-1">Nomor Sertifikat</dt>
+            <dd class="text-[.92rem] t-muted font-medium tabular-nums">ID35110085053771126</dd>
+          </div>
+          <div>
+            <dt class="text-[.68rem] uppercase tracking-[.16em] t-gold mb-1">Pelaku Usaha</dt>
+            <dd class="text-[.92rem] t-muted font-medium">KITA TERBAIK ABADI</dd>
+          </div>
+          <div class="sm:col-span-2">
+            <dt class="text-[.68rem] uppercase tracking-[.16em] t-gold mb-2">Produk Tercakup</dt>
+            <dd class="flex flex-wrap gap-2">
+              <span class="text-[.8rem] px-3 py-1.5 rounded-full border border-gold/25 t-muted">Dark</span>
+              <span class="text-[.8rem] px-3 py-1.5 rounded-full border border-gold/25 t-muted">Matcha</span>
+              <span class="text-[.8rem] px-3 py-1.5 rounded-full border border-gold/25 t-muted">Hazelnut</span>
+              <span class="text-[.8rem] px-3 py-1.5 rounded-full border border-gold/25 t-muted">Caramel</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ KOLEKSI / HARGA ══════════════════════ -->
+<section id="koleksi" class="sec theme-light py-24 lg:py-32 relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl mx-auto text-center mb-14">
+      <p class="eyebrow t-gold mb-5 reveal">Daftar Harga</p>
+      <h2 class="h-lg mb-6 reveal" style="--d:90ms">Empat rasa,<br> <span class="italic gold-text">satu standar mutu</span></h2>
+      <p class="lede reveal" style="--d:170ms">
+        Setiap box ukuran reguler berisi 25 potong, dipotong dan dikemas pada hari yang sama.
+      </p>
+      <div class="divider-leaf mt-8 reveal" style="--d:240ms"><span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" class="t-gold" opacity=".85"><path d="M12 2c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/></svg>
+      <span></span></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+
+      <div class="tier reveal" style="--d:60ms">
+        <div class="tier-in p-5 flex flex-col h-full">
+          <div class="imgwrap rounded-2xl overflow-hidden mb-5 aspect-[4/3] bg-[#F3EFE7]">
+            <img src="assets/prod-dark.jpg" alt="Dark Chocolate Reguler Size — box dan tray berisi 25 potong" loading="lazy">
+          </div>
+          <h3 class="font-display text-[1.45rem] leading-tight mb-1">Dark Chocolate</h3>
+          <p class="text-[.8rem] t-soft mb-4">Reguler Size · 25 potong</p>
+          <p class="card-b mb-5">Couverture gelap dengan akhir sedikit pahit, dilapis kakao murni. Manisnya terkendali.</p>
+          <div class="mt-auto">
+            <p class="font-display text-[1.9rem] leading-none mb-4">Rp 95.000</p>
+            <a href="#pesan" data-pick="Dark Chocolate Reguler Size — Rp 95.000" class="btn btn-ghost w-full !py-3 !text-[.84rem]">Pilih varian ini</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tier reveal" style="--d:130ms">
+        <div class="tier-in p-5 flex flex-col h-full">
+          <div class="imgwrap rounded-2xl overflow-hidden mb-5 aspect-[4/3] bg-[#F3EFE7]">
+            <img src="assets/prod-matcha.jpg" alt="Matcha Chocolate Reguler Size — box dan tray berisi 25 potong" loading="lazy">
+          </div>
+          <h3 class="font-display text-[1.45rem] leading-tight mb-1">Matcha Chocolate</h3>
+          <p class="text-[.8rem] t-soft mb-4">Reguler Size · 25 potong</p>
+          <p class="card-b mb-5">Getir hijau matcha yang elegan bertemu ganache krim segar. Varian paling berkarakter.</p>
+          <div class="mt-auto">
+            <p class="font-display text-[1.9rem] leading-none mb-4">Rp 130.000</p>
+            <a href="#pesan" data-pick="Matcha Chocolate Reguler Size — Rp 130.000" class="btn btn-ghost w-full !py-3 !text-[.84rem]">Pilih varian ini</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tier reveal" style="--d:200ms">
+        <div class="tier-in p-5 flex flex-col h-full">
+          <div class="imgwrap rounded-2xl overflow-hidden mb-5 aspect-[4/3] bg-[#F3EFE7]">
+            <img src="assets/prod-hazelnut.jpg" alt="Hazelnut Chocolate Reguler Size — box dan tray berisi 25 potong" loading="lazy">
+          </div>
+          <h3 class="font-display text-[1.45rem] leading-tight mb-1">Hazelnut Chocolate</h3>
+          <p class="text-[.8rem] t-soft mb-4">Reguler Size · 25 potong</p>
+          <p class="card-b mb-5">Aroma hazelnut panggang yang hangat, berpadu dengan ganache yang lembut dan gurih.</p>
+          <div class="mt-auto">
+            <p class="font-display text-[1.9rem] leading-none mb-4">Rp 125.000</p>
+            <a href="#pesan" data-pick="Hazelnut Chocolate Reguler Size — Rp 125.000" class="btn btn-ghost w-full !py-3 !text-[.84rem]">Pilih varian ini</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tier reveal" style="--d:270ms">
+        <div class="tier-in p-5 flex flex-col h-full">
+          <div class="imgwrap rounded-2xl overflow-hidden mb-5 aspect-[4/3] bg-[#F3EFE7]">
+            <img src="assets/prod-caramel.jpg" alt="Caramel Chocolate Reguler Size — box dan tray berisi 25 potong" loading="lazy">
+          </div>
+          <h3 class="font-display text-[1.45rem] leading-tight mb-1">Caramel Chocolate</h3>
+          <p class="text-[.8rem] t-soft mb-4">Reguler Size · 25 potong</p>
+          <p class="card-b mb-5">Karamel lembut dengan sentuhan gurih-manis yang membulat di akhir gigitan.</p>
+          <div class="mt-auto">
+            <p class="font-display text-[1.9rem] leading-none mb-4">Rp 125.000</p>
+            <a href="#pesan" data-pick="Caramel Chocolate Reguler Size — Rp 125.000" class="btn btn-ghost w-full !py-3 !text-[.84rem]">Pilih varian ini</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- hampers / custom -->
+    <div class="mt-6 rounded-[24px] border border-[rgba(78,10,20,.12)] bg-white p-7 sm:p-9
+                flex flex-col md:flex-row md:items-center gap-6 justify-between reveal" style="--d:340ms">
+      <div class="max-w-xl">
+        <h3 class="font-display text-2xl mb-2">Hampers &amp; pesanan korporat</h3>
+        <p class="card-b">
+          Isi, kartu ucapan berlogo perusahaan, dan jumlah box bisa disesuaikan.
+          Hubungi kami untuk penawaran sesuai kebutuhan acara Anda.
+        </p>
+      </div>
+      <a href="#pesan" data-pick="Hampers Keetha — custom" class="btn btn-gold shrink-0">Konsultasi hampers</a>
+    </div>
+
+    <p class="text-center text-[.82rem] t-soft mt-8 reveal">
+      Harga belum termasuk ongkos kirim. Pengiriman luar kota menggunakan ice pack &amp; kurir tercepat.
+    </p>
+  </div>
+</section>
+
+<!-- ══════════════════════ TESTIMONI ══════════════════════ -->
+<section id="testimoni" class="sec py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 -z-10">
+    <img src="assets/nama-macro.jpg" alt="" aria-hidden="true" class="w-full h-full object-cover opacity-[.10]" loading="lazy">
+    <div class="absolute inset-0 bg-[radial-gradient(70%_60%_at_50%_40%,rgba(58,8,16,.7),rgba(20,4,7,.96)_72%)]"></div>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl mx-auto text-center mb-16">
+      <p class="eyebrow t-gold mb-5 reveal">Testimoni</p>
+      <h2 class="h-lg reveal" style="--d:90ms">Yang mereka katakan<br> <span class="italic gold-text">setelah gigitan pertama</span></h2>
+    </div>
+
+    <!-- hero quote -->
+    <figure class="max-w-3xl mx-auto text-center mb-16 reveal" style="--d:140ms">
+      <blockquote class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight gold-text">“Lo mah enak.”</blockquote>
+      <figcaption class="mt-5 text-[.84rem] t-soft">Komentar pelanggan di Instagram Keetha</figcaption>
+    </figure>
+
+    <!-- grid -->
+    <div class="grid md:grid-cols-3 gap-5">
+      <!-- GANTI: nama, foto, dan isi testimoni dengan yang asli -->
+      <article class="card p-7 reveal" style="--d:60ms">
+        <div class="flex gap-0.5 text-gold mb-4">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+        </div>
+        <p class="text-[.95rem] leading-relaxed t-muted mb-6">
+          Awalnya ragu karena harganya di atas cokelat biasa. Satu gigitan dan saya paham
+          bedanya di mana. Teksturnya benar-benar lumer, nggak bikin eneg.
+        </p>
+        <div class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-ruby to-wine grid place-items-center font-trajan text-goldlt text-sm">A</span>
+          <div><p class="text-[.88rem] font-semibold">Alya R.</p><p class="text-[.76rem] t-soft">Sumbersari, Jember</p></div>
+        </div>
+      </article>
+
+      <article class="card p-7 reveal" style="--d:150ms">
+        <div class="flex gap-0.5 text-gold mb-4">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+        </div>
+        <p class="text-[.95rem] leading-relaxed t-muted mb-6">
+          Saya pakai buat hampers kantor akhir tahun. Yang terima langsung nanya belinya
+          di mana. Kemasannya memang beda kelas untuk ukuran oleh-oleh Jember.
+        </p>
+        <div class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-ruby to-wine grid place-items-center font-trajan text-goldlt text-sm">B</span>
+          <div><p class="text-[.88rem] font-semibold">Bayu P.</p><p class="text-[.76rem] t-soft">HR Manager</p></div>
+        </div>
+      </article>
+
+      <article class="card p-7 reveal" style="--d:240ms">
+        <div class="flex gap-0.5 text-gold mb-4">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>
+        </div>
+        <p class="text-[.95rem] leading-relaxed t-muted mb-6">
+          Matcha-nya tidak terlalu manis, getirnya pas. Jarang ada di Jember yang
+          beneran berani bikin matcha seperti ini. Sudah repeat tiga kali.
+        </p>
+        <div class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-ruby to-wine grid place-items-center font-trajan text-goldlt text-sm">N</span>
+          <div><p class="text-[.88rem] font-semibold">Nadia S.</p><p class="text-[.76rem] t-soft">Mahasiswa UNMUH</p></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ BUTIK ══════════════════════ -->
+<section id="butik" class="sec theme-light py-24 lg:py-32 relative overflow-hidden">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+    <div class="reveal-l order-2 lg:order-1">
+      <p class="eyebrow t-gold mb-5">Butik Kami</p>
+      <h2 class="h-lg mb-6">Mampir, dan lihat<br> <span class="italic gold-text">langsung dari etalase</span></h2>
+      <p class="lede mb-9">
+        Butik Keetha ada di Perumahan Gunung Batu E11, Sumbersari — beberapa menit dari UNMUH Jember.
+        Datang sore hari saat batch baru selesai dipotong, dan Anda akan mengerti
+        kenapa kami bersikeras membuatnya segar.
+      </p>
+
+      <dl class="space-y-5 mb-9">
+        <div class="flex gap-4">
+          <span class="ico ico-gold !mb-0 !w-10 !h-10">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div><dt class="text-[.7rem] uppercase tracking-[.16em] t-gold mb-1">Alamat</dt>
+          <!-- GANTI: alamat lengkap butik -->
+          <dd class="text-[.95rem] t-muted">Perumahan Gunung Batu E11, Sumbersari,<br>Jember, Jawa Timur 68121</dd></div>
+        </div>
+        <div class="flex gap-4">
+          <span class="ico ico-gold !mb-0 !w-10 !h-10">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <div><dt class="text-[.7rem] uppercase tracking-[.16em] t-gold mb-1">Jam Buka</dt>
+          <!-- GANTI: jam operasional asli -->
+          <dd class="text-[.95rem] t-muted">Setiap hari · 10.00 – 21.00 WIB</dd></div>
+        </div>
+        <div class="flex gap-4">
+          <span class="ico ico-gold !mb-0 !w-10 !h-10">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          </span>
+          <div><dt class="text-[.7rem] uppercase tracking-[.16em] t-gold mb-1">WhatsApp</dt>
+          <!-- GANTI: nomor WhatsApp asli -->
+          <dd class="text-[.95rem] t-muted">+62 812-3456-7890</dd></div>
+        </div>
+      </dl>
+
+      <div class="flex flex-wrap gap-3.5">
+        <!-- GANTI: link Google Maps butik -->
+        <a href="https://share.google/JQq9rIT4MyYPZoHDC" target="_blank" rel="noopener" class="btn btn-ghost magnetic">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Buka di Google Maps
+        </a>
+        <a href="https://www.instagram.com/keethachocolate.id/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Instagram</a>
+      </div>
+    </div>
+
+    <!-- store photos -->
+    <div class="reveal-r order-1 lg:order-2 grid grid-cols-2 gap-4">
+      <div class="imgwrap rounded-[22px] overflow-hidden border border-gold/16 col-span-2 shadow-[0_40px_90px_-40px_rgba(0,0,0,1)]">
+        <img src="assets/store.jpg" alt="Interior butik Keetha Chocolate di Jember" class="duotone aspect-[16/11]" loading="lazy">
+      </div>
+      <div class="col-span-2 relative rounded-[22px] overflow-hidden border border-[rgba(78,10,20,.14)]
+                  shadow-[0_24px_50px_-30px_rgba(60,12,20,.45)] bg-[#EFE8DC]">
+        <div class="absolute inset-0 grid place-items-center text-center px-6 pointer-events-none">
+          <div>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                 class="t-gold mx-auto mb-2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <p class="text-[.84rem] t-muted leading-relaxed">Perumahan Gunung Batu E11, Sumbersari<br>Jember, Jawa Timur 68121</p>
+          </div>
+        </div>
+        <iframe class="relative"
+          title="Peta lokasi butik Keetha Chocolate, Perumahan Gunung Batu E11, Sumbersari, Jember"
+          src="https://www.google.com/maps?q=Keetha%20Chocolate%2C%20Perumahan%20Gunung%20Batu%20E11%2C%20Sumbersari%2C%20Jember&amp;z=16&amp;output=embed"
+          width="100%" height="260" style="border:0;display:block" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ FORM / LEAD CAPTURE ══════════════════════ -->
+<section id="pesan" class="sec py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 -z-10 bg-[linear-gradient(180deg,transparent,rgba(78,10,20,.35),transparent)]"></div>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="rounded-[32px] border border-gold/18 overflow-hidden grid lg:grid-cols-[1fr_1.08fr]"
+         style="background:linear-gradient(160deg,rgba(58,7,14,.85),rgba(20,4,7,.92))">
+
+      <!-- left: promo -->
+      <div class="relative p-9 sm:p-11 flex flex-col justify-between min-h-[320px]">
+        <div class="absolute inset-0 opacity-25">
+          <img src="assets/promo-1212.jpg" alt="" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-br from-wine/85 via-ink/85 to-ink"></div>
+        <div class="relative">
+          <p class="eyebrow t-gold mb-5 reveal">Pesan Sekarang</p>
+          <h2 class="h-lg mb-5 reveal" style="--d:80ms">Satu formulir,<br> <span class="italic gold-text">kami yang hubungi</span></h2>
+          <p class="text-[.95rem] leading-relaxed t-muted max-w-sm reveal" style="--d:150ms">
+            Isi data Anda dan tim kami akan menghubungi lewat WhatsApp dalam
+            waktu singkat untuk konfirmasi pesanan, stok, dan pengiriman.
+          </p>
+        </div>
+        <div class="relative mt-10 flex items-center gap-3 reveal" style="--d:220ms">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <p class="text-[.83rem] t-muted">Promo 12.12 aktif · diskon hingga 25%</p>
+        </div>
+      </div>
+
+      <!-- right: form -->
+      <div class="p-9 sm:p-11 bg-ink/40">
+        <form id="leadForm" novalidate class="space-y-5">
+          <div>
+            <label class="lbl" for="nama">Nama Lengkap</label>
+            <input class="field" type="text" id="nama" name="nama" required placeholder="Nama Anda" autocomplete="name">
+          </div>
+          <div>
+            <label class="lbl" for="kontak">Nomor WhatsApp</label>
+            <input class="field" type="tel" id="kontak" name="kontak" required placeholder="08xxxxxxxxxx" autocomplete="tel">
+          </div>
+          <div>
+            <label class="lbl" for="paket">Varian yang Diminati</label>
+            <select class="field" id="paket" name="paket" required>
+              <option value="">— Pilih varian —</option>
+              <option>Dark Chocolate Reguler Size — Rp 95.000</option>
+              <option>Matcha Chocolate Reguler Size — Rp 130.000</option>
+              <option>Hazelnut Chocolate Reguler Size — Rp 125.000</option>
+              <option>Caramel Chocolate Reguler Size — Rp 125.000</option>
+              <option>Hampers Keetha — custom</option>
+              <option>Belum tahu, mau konsultasi dulu</option>
+            </select>
+          </div>
+          <div>
+            <label class="lbl" for="pesanText">Pesan (opsional)</label>
+            <textarea class="field resize-none" id="pesanText" name="pesan" rows="3" placeholder="Jumlah box, tanggal dibutuhkan, atau permintaan khusus…"></textarea>
+          </div>
+
+          <button type="submit" id="submitBtn" class="btn btn-gold w-full !py-4">Kirim Sekarang</button>
+
+          <div id="formAlert" class="hidden" role="status" aria-live="polite"></div>
+
+          <p class="text-[.76rem] t-soft text-center leading-relaxed">
+            Dengan mengirim, Anda setuju dihubungi oleh tim Keetha Chocolate.
+            Data Anda tidak dibagikan ke pihak lain.
+          </p>
+
+          <div class="flex items-center gap-3 pt-1">
+            <span class="h-px flex-1 bg-gold/15"></span>
+            <span class="text-[.7rem] uppercase tracking-[.18em] t-soft">atau</span>
+            <span class="h-px flex-1 bg-gold/15"></span>
+          </div>
+
+          <!-- GANTI: nomor WhatsApp asli -->
+          <a id="waDirect" href="https://wa.me/6281234567890?text=Halo%20Keetha%20Chocolate%2C%20saya%20ingin%20pesan."
+             target="_blank" rel="noopener"
+             class="btn w-full !py-3.5 border border-emerald-500/35 text-emerald-300 hover:bg-emerald-500/10 transition">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1s-.7 1-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-1-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.2 3.2 0 0 0-1 2.4c0 1.4 1 2.8 1.2 3 .1.2 2 3.1 5 4.3 1.8.8 2.6.9 3.5.7.5-.1 1.7-.7 1.9-1.4.3-.7.3-1.3.2-1.4l-.3-.2ZM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+            Chat Langsung via WhatsApp
+          </a>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ FAQ ══════════════════════ -->
+<section id="faq" class="sec theme-light py-24 lg:py-32">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-14">
+      <p class="eyebrow t-gold mb-5 reveal">FAQ</p>
+      <h2 class="h-lg reveal" style="--d:90ms">Pertanyaan yang<br> <span class="italic gold-text">sering ditanyakan</span></h2>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item reveal" style="--d:40ms">
+        <button class="faq-q" aria-expanded="false">
+          <span>Apa itu nama chocolate?</span>
+          <span class="faq-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8A04B" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div><p class="pb-6 pr-10 text-[.94rem] leading-relaxed t-muted">
+          <i>Nama chocolate</i> (生チョコ) adalah cokelat ganache ala Jepang dengan kandungan krim segar yang tinggi.
+          Teksturnya jauh lebih lembut daripada cokelat batangan dan mulai meleleh di suhu tubuh.
+          Karena memakai krim asli, umurnya pendek dan harus disimpan dingin — itu bagian dari kelebihannya.
+        </p></div></div>
+      </div>
+
+      <div class="faq-item reveal" style="--d:90ms">
+        <button class="faq-q" aria-expanded="false">
+          <span>Apakah produk Keetha sudah bersertifikat halal?</span>
+          <span class="faq-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" class="t-gold"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div><p class="pb-6 pr-10 text-[.94rem] leading-relaxed t-muted">
+          Sudah. Keempat varian — Dark, Matcha, Hazelnut, dan Caramel — tercakup dalam sertifikat halal
+          nomor <b>ID35110085053771126</b> atas nama KITA TERBAIK ABADI, diterbitkan Badan Penyelenggara
+          Jaminan Produk Halal (BPJPH) pada 23 November 2026. Nomor tersebut bisa Anda verifikasi sendiri
+          lewat QR pada bagian sertifikasi di atas.
+        </p></div></div>
+      </div>
+
+      <div class="faq-item reveal" style="--d:140ms">
+        <button class="faq-q" aria-expanded="false">
+          <span>Apakah bisa dikirim ke luar kota?</span>
+          <span class="faq-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8A04B" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div><p class="pb-6 pr-10 text-[.94rem] leading-relaxed t-muted">
+          Bisa. Pengiriman luar kota kami kemas dengan ice pack dan insulasi, serta
+          menggunakan layanan tercepat yang tersedia di rute Anda. Untuk jarak jauh,
+          kami akan mengonfirmasi dulu estimasi waktu tempuh sebelum mengirim.
+        </p></div></div>
+      </div>
+
+      <div class="faq-item reveal" style="--d:190ms">
+        <button class="faq-q" aria-expanded="false">
+          <span>Bisa pesan hampers untuk perusahaan?</span>
+          <span class="faq-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8A04B" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div><p class="pb-6 pr-10 text-[.94rem] leading-relaxed t-muted">
+          Tentu. Kami melayani hampers korporat dengan kartu ucapan berlogo perusahaan,
+          pilihan isi yang bisa disesuaikan, dan pengiriman terjadwal ke banyak alamat.
+          Hubungi kami minimal beberapa hari sebelum tanggal yang dibutuhkan.
+        </p></div></div>
+      </div>
+
+      <div class="faq-item reveal" style="--d:240ms">
+        <button class="faq-q" aria-expanded="false">
+          <span>Di mana lokasi butik Keetha?</span>
+          <span class="faq-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8A04B" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div><p class="pb-6 pr-10 text-[.94rem] leading-relaxed t-muted">
+          Di kawasan Gunung Batu, Jember — beberapa menit dari UNMUH Jember.
+          Alamat lengkap dan penunjuk arah ada di bagian <a href="#butik" class="text-goldlt underline underline-offset-4">Butik Kami</a>.
+        </p></div></div>
+      </div>
+
+      <div class="faq-item reveal" style="--d:290ms">
+        <button class="faq-q" aria-expanded="false">
+          <span>Metode pembayaran apa saja yang diterima?</span>
+          <span class="faq-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8A04B" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div><p class="pb-6 pr-10 text-[.94rem] leading-relaxed t-muted">
+          Transfer bank, QRIS, dan e-wallet. Untuk pembelian langsung di butik,
+          pembayaran tunai juga diterima.
+          <!-- GANTI: sesuaikan metode pembayaran yang benar -->
+        </p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ FINAL CTA ══════════════════════ -->
+<section class="sec relative py-28 lg:py-36 overflow-hidden">
+  <div class="absolute inset-0 -z-10">
+    <img src="assets/box-hands.jpg" alt="" class="w-full h-full object-cover opacity-20">
+    <div class="absolute inset-0 bg-gradient-to-b from-ink via-wine/40 to-ink"></div>
+  </div>
+
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+    <div class="divider-leaf mb-9 reveal"><span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#C8A04B" opacity=".85"><path d="M12 2c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/></svg>
+    <span></span></div>
+
+    <h2 class="h-xl mb-7 reveal" style="--d:80ms">
+      Ada momen yang pantas<br><span class="italic gold-text">dirayakan lebih manis.</span>
+    </h2>
+    <p class="lede max-w-xl mx-auto mb-10 reveal" style="--d:170ms">
+      Batch hari ini terbatas. Pesan sekarang untuk mengamankan stok Anda —
+      dan manfaatkan promo 12.12 sebelum 22 Desember.
+    </p>
+    <div class="flex flex-wrap gap-3.5 justify-center reveal" style="--d:250ms">
+      <a href="#pesan" class="btn btn-gold magnetic !px-9 !py-4">
+        Pesan Sekarang
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#koleksi" class="btn btn-ghost magnetic !px-9 !py-4">Lihat Koleksi</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ FOOTER ══════════════════════ -->
+<footer class="relative border-t border-gold/14 bg-gradient-to-b from-night to-ink pt-16 pb-9">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10 mb-12">
+
+      <div>
+        <svg width="212" height="50" viewBox="0 0 330 78" fill="none" class="mb-5" aria-label="Keetha Chocolate">
+        <defs>
+          <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FBEBC0"/><stop offset="30%" stop-color="#E3C071"/>
+            <stop offset="58%" stop-color="#C8A04B"/><stop offset="100%" stop-color="#9C7128"/>
+          </linearGradient>
+        </defs>
+        <!-- mark -->
+        <text x="2" y="58" font-family="Cinzel,Georgia,serif" font-size="62" font-weight="600" fill="url(#gold3)">K</text>
+        <g fill="url(#gold3)" transform="translate(41,45) rotate(16)">
+          <path d="M0,-14 C5,-11 6.7,-4.6 6.7,0 C6.7,5.8 4.2,11.4 0,14.4 C-4.2,11.4 -6.7,5.8 -6.7,0 C-6.7,-4.6 -5,-11 0,-14 Z"/>
+          <g stroke="#4E0A14" stroke-width=".9" opacity=".45" fill="none">
+            <path d="M-3.3,-9.8 C-3.8,-3.2 -3.8,4.2 -3.3,10.2"/><path d="M0,-12.4 L0,12.8"/><path d="M3.3,-9.8 C3.8,-3.2 3.8,4.2 3.3,10.2"/>
+          </g>
+        </g>
+        <g fill="url(#gold3)" transform="translate(45,31) rotate(-27) scale(.86)">
+          <path d="M0,0 C11,-7.4 27,-9.4 43,-5.6 C29,-.6 12,3.8 0,0 Z"/>
+          <path d="M0,0 C14,-2.4 29,-4.6 43,-5.6" stroke="#4E0A14" stroke-width=".8" opacity=".4" fill="none"/>
+        </g>
+        <g fill="url(#gold3)" transform="translate(48,51) rotate(13) scale(.78)">
+          <path d="M0,0 C11,-7.4 27,-9.4 43,-5.6 C29,-.6 12,3.8 0,0 Z"/>
+          <path d="M0,0 C14,-2.4 29,-4.6 43,-5.6" stroke="#4E0A14" stroke-width=".8" opacity=".4" fill="none"/>
+        </g>
+        <!-- divider -->
+        <path d="M108,15 L108,62" stroke="url(#gold3)" stroke-width="1" opacity=".38"/>
+        <!-- wordmark -->
+        <text x="124" y="41" font-family="Cinzel,Georgia,serif" font-size="27" font-weight="600"
+              letter-spacing="6.4" fill="url(#gold3)">KEETHA</text>
+        <text x="127" y="59" font-family="Cinzel,Georgia,serif" font-size="9.4" font-weight="400"
+              letter-spacing="7.6" fill="url(#gold3)" opacity=".9">CHOCOLATE</text>
+      </svg>
+        <p class="text-[.9rem] leading-relaxed t-muted max-w-xs mb-6">
+          Cokelat artisanal ala Jepang, dibuat segar setiap hari di Perumahan Gunung Batu, Jember.
+        </p>
+        <div class="flex items-center gap-2.5 mb-6">
+          <img src="assets/halal-mark.png" alt="Sertifikat halal BPJPH" class="w-7 h-auto bg-white rounded-[4px] p-[3px]">
+          <span class="text-[.75rem] t-soft leading-tight">Halal BPJPH<br><span class="tabular-nums">ID35110085053771126</span></span>
+        </div>
+        <div class="flex gap-3">
+          <a href="https://www.instagram.com/keethachocolate.id/" target="_blank" rel="noopener" aria-label="Instagram"
+             class="w-10 h-10 rounded-full border border-gold/25 grid place-items-center t-gold hover:text-goldlt hover:border-gold/60 transition">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <!-- GANTI: link TikTok & WhatsApp asli -->
+          <a href="#" target="_blank" rel="noopener" aria-label="TikTok"
+             class="w-10 h-10 rounded-full border border-gold/25 grid place-items-center t-gold hover:text-goldlt hover:border-gold/60 transition">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 2h-3v13.2a2.8 2.8 0 1 1-2.3-2.8V9.3a6 6 0 1 0 5.3 6V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.4 4.4 0 0 1-4.3-4.3V2Z"/></svg>
+          </a>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="WhatsApp"
+             class="w-10 h-10 rounded-full border border-gold/25 grid place-items-center t-gold hover:text-goldlt hover:border-gold/60 transition">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="eyebrow text-[.6rem] t-gold mb-5">Jelajahi</h4>
+        <ul class="space-y-3 text-[.9rem] t-muted">
+          <li><a href="#cerita" class="hover:text-goldlt transition">Cerita Kami</a></li>
+          <li><a href="#keunggulan" class="hover:text-goldlt transition">Keunggulan</a></li>
+          <li><a href="#koleksi" class="hover:text-goldlt transition">Daftar Harga</a></li>
+          <li><a href="#halal" class="hover:text-goldlt transition">Sertifikasi Halal</a></li>
+          <li><a href="#testimoni" class="hover:text-goldlt transition">Testimoni</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="eyebrow text-[.6rem] t-gold mb-5">Bantuan</h4>
+        <ul class="space-y-3 text-[.9rem] t-muted">
+          <li><a href="#faq" class="hover:text-goldlt transition">FAQ</a></li>
+          <li><a href="#pesan" class="hover:text-goldlt transition">Cara Pesan</a></li>
+          <li><a href="#butik" class="hover:text-goldlt transition">Lokasi Butik</a></li>
+          <li><a href="https://keethachocolate.blogspot.com" target="_blank" rel="noopener" class="hover:text-goldlt transition">Blog</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="eyebrow text-[.6rem] t-gold mb-5">Hubungi</h4>
+        <ul class="space-y-3 text-[.9rem] t-muted">
+          <!-- GANTI: kontak asli -->
+          <li><a href="https://wa.me/6281234567890" class="hover:text-goldlt transition">+62 812-3456-7890</a></li>
+          <li><a href="mailto:halo@keethachocolate.com" class="hover:text-goldlt transition">halo@keethachocolate.com</a></li>
+          <li class="leading-relaxed">Perumahan Gunung Batu E11,<br>Sumbersari, Jember 68121</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="gold-rule mb-7"></div>
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-[.8rem] t-soft">
+      <p>© <span id="year">2026</span> Keetha Chocolate. Seluruh hak cipta dilindungi.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-goldlt transition">Kebijakan Privasi</a>
+        <a href="#" class="hover:text-goldlt transition">Syarat &amp; Ketentuan</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- floating WA + to top -->
+<a href="https://wa.me/6281234567890?text=Halo%20Keetha%20Chocolate%2C%20saya%20ingin%20pesan."
+   target="_blank" rel="noopener" aria-label="Chat WhatsApp"
+   class="wa-float fixed bottom-5 right-5 z-[95] w-14 h-14 rounded-full grid place-items-center
+          bg-[#25D366] text-white transition-transform duration-300">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1s-.7 1-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-1-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.2 3.2 0 0 0-1 2.4c0 1.4 1 2.8 1.2 3 .1.2 2 3.1 5 4.3 1.8.8 2.6.9 3.5.7.5-.1 1.7-.7 1.9-1.4.3-.7.3-1.3.2-1.4l-.3-.2ZM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+</a>
+<button id="toTop" aria-label="Kembali ke atas"
+  class="fixed bottom-[5.6rem] right-5 z-[95] w-11 h-11 rounded-full grid place-items-center
+         border border-gold/35 bg-ink/80 backdrop-blur text-goldlt">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+/* ============================================================
+   KONFIGURASI — ganti dua baris ini saja
+   ============================================================ */
+const GAS_URL  = 'https://script.google.com/macros/s/AKfycbxDxiaQYBI3JSKHSKvNJy3_PCex8cwlPqtyfBMINeluwqeNWlNcbtK9mnwi0yoqzG9L/exec';   // <- tempel URL Web App /exec
+const WA_PHONE = '6285111555617';                    // <- nomor WhatsApp (format 62…)
+/* ============================================================ */
+
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- word reveal on load ---------- */
+window.addEventListener('load', () => document.body.classList.add('loaded'));
+document.body.classList.add('loaded');
+// setelah animasi intro selesai, hentikan kliping agar ekor huruf (g, j, y) tidak terpotong
+setTimeout(() => document.body.classList.add('wm-done'), reduce ? 0 : 1800);
+
+/* ---------- scroll progress + nav + toTop ---------- */
+const nav = document.getElementById('nav');
+const bar = document.getElementById('progress');
+const toTop = document.getElementById('toTop');
+let ticking = false;
+function onScroll(){
+  const y = window.scrollY;
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+  nav.classList.toggle('stuck', y > 40);
+  toTop.classList.toggle('show', y > 900);
+  ticking = false;
+}
+addEventListener('scroll', () => { if(!ticking){ requestAnimationFrame(onScroll); ticking = true; } }, {passive:true});
+onScroll();
+toTop.addEventListener('click', () => scrollTo({top:0, behavior:'smooth'}));
+
+/* ---------- announcement bar ---------- */
+document.getElementById('closeBar').addEventListener('click', e => e.target.closest('#topbar').remove());
+
+/* ---------- countdown (promo 12.12 berakhir 22 Des) ---------- */
+const deadline = new Date('2026-12-22T23:59:59+07:00').getTime();
+const cd = document.getElementById('countdown');
+function tick(){
+  if(!cd) return;
+  const d = deadline - Date.now();
+  if(d <= 0){ cd.textContent = 'Promo berakhir'; return; }
+  const dd = Math.floor(d/864e5), hh = Math.floor(d%864e5/36e5),
+        mm = Math.floor(d%36e5/6e4), ss = Math.floor(d%6e4/1e3);
+  cd.textContent = `Berakhir ${dd}h ${String(hh).padStart(2,'0')}:${String(mm).padStart(2,'0')}:${String(ss).padStart(2,'0')}`;
+}
+tick(); setInterval(tick, 1000);
+
+/* ---------- mobile drawer ---------- */
+const drawer = document.getElementById('drawer'), scrim = document.getElementById('scrim'),
+      burger = document.getElementById('burger');
+function setDrawer(open){
+  drawer.classList.toggle('open', open);
+  scrim.style.opacity = open ? '1' : '0';
+  scrim.style.pointerEvents = open ? 'auto' : 'none';
+  burger.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+burger.addEventListener('click', () => setDrawer(true));
+document.getElementById('closeDrawer').addEventListener('click', () => setDrawer(false));
+scrim.addEventListener('click', () => setDrawer(false));
+drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+addEventListener('keydown', e => { if(e.key === 'Escape') setDrawer(false); });
+
+/* ---------- reveal on scroll ---------- */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+}, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r,.reveal-s').forEach(el => io.observe(el));
+// hero tampil penuh sejak awal — jangan menunggu scroll
+document.querySelectorAll('#hero .reveal,#hero .reveal-l,#hero .reveal-r,#hero .reveal-s')
+  .forEach(el => { el.classList.add('in'); io.unobserve(el); });
+
+/* ---------- counters ---------- */
+const cio = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if(!en.isIntersecting) return;
+    const el = en.target, target = +el.dataset.count;
+    cio.unobserve(el);
+    if(reduce || target === 0){ el.textContent = target; return; }
+    const t0 = performance.now(), dur = 1500;
+    (function step(t){
+      const p = Math.min((t - t0) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if(p < 1) requestAnimationFrame(step);
+    })(t0);
+  });
+}, {threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
+
+/* ---------- card spotlight ---------- */
+document.querySelectorAll('.card').forEach(c => {
+  c.addEventListener('pointermove', e => {
+    const r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+    c.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+  });
+});
+
+/* ---------- magnetic buttons ---------- */
+if(!reduce && matchMedia('(pointer:fine)').matches){
+  document.querySelectorAll('.magnetic').forEach(b => {
+    b.addEventListener('pointermove', e => {
+      const r = b.getBoundingClientRect();
+      b.style.transform = `translate(${(e.clientX - r.left - r.width/2)*.16}px, ${(e.clientY - r.top - r.height/2)*.22}px)`;
+    });
+    b.addEventListener('pointerleave', () => { b.style.transform = ''; });
+  });
+}
+
+/* ---------- 3D hero: mouse parallax + scroll rotate ---------- */
+const rig = document.getElementById('rig'), stage = document.getElementById('stage');
+if(rig && !reduce){
+  let tx = -26, ty = -21, cx = -26, cy = -21, scrollRot = 0;
+  addEventListener('pointermove', e => {
+    const nx = (e.clientX / innerWidth  - .5) * 2;
+    const ny = (e.clientY / innerHeight - .5) * 2;
+    tx = -26 + nx * 16;
+    ty = -21 - ny * 11;
+  }, {passive:true});
+  addEventListener('scroll', () => {
+    const r = stage.getBoundingClientRect();
+    scrollRot = (1 - (r.top + r.height/2) / innerHeight) * 13;
+  }, {passive:true});
+  (function loop(){
+    cx += (tx + scrollRot - cx) * .06;
+    cy += (ty - cy) * .06;
+    rig.style.setProperty('--ry', cx.toFixed(2) + 'deg');
+    rig.style.setProperty('--rx', cy.toFixed(2) + 'deg');
+    requestAnimationFrame(loop);
+  })();
+
+  /* dust motes */
+  for(let i = 0; i < 14; i++){
+    const m = document.createElement('i');
+    m.className = 'mote';
+    const s = 1.5 + Math.random() * 2.5;
+    m.style.cssText = `width:${s}px;height:${s}px;left:${8 + Math.random()*84}%;top:${55 + Math.random()*40}%;
+      animation-duration:${7 + Math.random()*8}s;animation-delay:${-Math.random()*12}s;opacity:${.25 + Math.random()*.45}`;
+    stage.appendChild(m);
+  }
+}
+
+/* ---------- FAQ ---------- */
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement, open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => {
+      i.classList.remove('open'); i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!open){ item.classList.add('open'); q.setAttribute('aria-expanded','true'); }
+  });
+});
+
+/* ---------- product pick -> prefill select ---------- */
+document.querySelectorAll('[data-pick]').forEach(a => {
+  a.addEventListener('click', () => {
+    const sel = document.getElementById('paket');
+    const want = a.dataset.pick;
+    [...sel.options].forEach(o => { if(o.value === want || o.text === want) sel.value = o.value || o.text; });
+    setTimeout(() => document.getElementById('nama').focus({preventScroll:true}), 700);
+  });
+});
+
+/* ---------- WhatsApp links use config ---------- */
+document.querySelectorAll('a[href*="wa.me/"]').forEach(a => {
+  a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + WA_PHONE);
+});
+
+/* ---------- FORM -> Google Apps Script ---------- */
+const form = document.getElementById('leadForm');
+const submitBtn = document.getElementById('submitBtn');
+const alertBox = document.getElementById('formAlert');
+const SPINNER = `<svg class="animate-spin h-5 w-5 inline-block mr-2" viewBox="0 0 24 24" fill="none">
+  <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+  <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path></svg> Mengirim…`;
+
+function showAlert(ok, msg){
+  alertBox.className = ok
+    ? 'p-4 rounded-xl bg-emerald-500/12 border border-emerald-500/30 text-emerald-300 text-sm font-medium'
+    : 'p-4 rounded-xl bg-rose-500/12 border border-rose-500/30 text-rose-300 text-sm font-medium';
+  alertBox.textContent = msg;
+  alertBox.classList.remove('hidden');
+}
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if(submitBtn.disabled) return;                       // cegah double-submit
+
+  if(!form.nama.value.trim() || !form.kontak.value.trim() || !form.paket.value){
+    showAlert(false, 'Mohon lengkapi nama, nomor WhatsApp, dan paket yang diminati.');
+    return;
+  }
+
+  const payload = {
+    nama:   form.nama.value.trim(),
+    kontak: form.kontak.value.trim(),
+    paket:  form.paket.value,
+    pesan:  form.pesan.value.trim()
+  };
+
+  // Fallback: kalau GAS belum dipasang, langsung arahkan ke WhatsApp
+  if(GAS_URL.indexOf('script.google.com') === -1){
+    const txt = `Halo Keetha Chocolate! 👋%0A%0ANama: ${encodeURIComponent(payload.nama)}%0AWhatsApp: ${encodeURIComponent(payload.kontak)}%0APaket: ${encodeURIComponent(payload.paket)}%0APesan: ${encodeURIComponent(payload.pesan || '-')}`;
+    showAlert(true, 'Mengarahkan Anda ke WhatsApp untuk menyelesaikan pesanan…');
+    window.open(`https://wa.me/${WA_PHONE}?text=${txt}`, '_blank', 'noopener');
+    form.reset();
+    return;
+  }
+
+  submitBtn.disabled = true;
+  const label = submitBtn.textContent;
+  submitBtn.innerHTML = SPINNER;
+
+  try{
+    const res = await fetch(GAS_URL, { method:'POST', body: JSON.stringify(payload), redirect:'follow' });
+    const result = await res.json();
+    if(result.status === 'success'){
+      showAlert(true, 'Terima kasih! Pesan Anda sudah kami terima. Tim kami akan menghubungi Anda via WhatsApp sebentar lagi.');
+      form.reset();
+    } else {
+      throw new Error(result.message || 'Gagal menyimpan data');
+    }
+  } catch(err){
+    showAlert(false, 'Gagal mengirim data. Silakan hubungi kami langsung via WhatsApp di bawah.');
+  } finally{
+    submitBtn.disabled = false;
+    submitBtn.textContent = label;
+  }
+});
+</script>
+</body>
+</html>
