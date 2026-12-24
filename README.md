@@ -1,182 +1,92 @@
-# Keetha Chocolate — Landing Page
+# Website Keetha Chocolate
 
-Landing page satu halaman untuk Keetha Chocolate (Jember). Biaya operasional **Rp 0**:
-GitHub Pages + Google Apps Script + Google Sheets.
+Situs statis dua bahasa untuk GitHub Pages, dengan akun pembeli, portal admin, dan ucapan Memories. Backend memakai Google Apps Script dan Google Sheets.
 
----
-
-## 1. Isi folder
-
-```
-index.html      → halaman (markup + JavaScript)
-styles.css      → font + design system + Tailwind terkompilasi
-assets/         → foto produk & butik
-assets/fonts/   → font self-hosted (Cormorant Garamond, Cinzel, Plus Jakarta Sans)
-Code.gs         → backend form (tempel di Apps Script)
-CNAME           → custom domain (hapus kalau belum punya domain)
-```
-
----
-
-## 2. Dua hal yang WAJIB diganti
-
-Buka `index.html`, cari blok **KONFIGURASI** di dekat bagian bawah:
-
-```js
-const GAS_URL  = 'URL_GOOGLE_APPS_SCRIPT_DISINI';
-const WA_PHONE = '6281234567890';
-```
-
-- `WA_PHONE` → nomor WhatsApp, format internasional tanpa `+` (contoh `6281234567890`).
-  Satu baris ini otomatis mengganti **semua** link WhatsApp di halaman.
-- `GAS_URL` → lihat langkah 3.
-
-> Selama `GAS_URL` belum diisi, form tetap berfungsi: data pengunjung
-> langsung diteruskan ke WhatsApp. Jadi halaman ini bisa dipakai hari ini juga.
-
----
-
-## 3. Form → Google Sheets
-
-1. Buat Google Sheet baru.
-2. **Extensions → Apps Script**, hapus isinya, tempel seluruh isi `Code.gs`.
-3. **Deploy → New deployment → Web app**
-   - Execute as: **Me**
-   - Who has access: **Anyone**
-4. Salin URL yang berakhiran `/exec`, tempel ke `GAS_URL`.
-5. Tes: buka URL `/exec` di browser — harus muncul `{"status":"ok", ...}`.
-
-Mau notifikasi email tiap lead masuk? Isi `NOTIFY_EMAIL` di `Code.gs`.
-
----
-
-## 4. Deploy ke GitHub Pages
-
-1. Buat repository baru, upload seluruh isi folder ini ke root.
-2. **Settings → Pages → Deploy from a branch** → `main` / `root`.
-3. Situs aktif di `https://<username>.github.io/<repo>/`.
-
-### Custom domain
-
-- Edit `CNAME`, isi dengan domain kamu (contoh: `www.keethachocolate.com`).
-- Di panel DNS penyedia domain, arahkan record `CNAME` `www` ke `<username>.github.io`.
-- Belum punya domain? **Hapus file `CNAME`.**
-
-### Blog (Blogger)
-
-Ganti `https://keethachocolate.blogspot.com` di navbar dan footer dengan URL blog kamu.
-Kalau pakai domain yang sama, arahkan Blogger ke `blog.keethachocolate.com`.
-
----
-
-## 5. Daftar yang perlu diverifikasi sebelum live
-
-Semua ditandai komentar `<!-- GANTI: ... -->` di dalam `index.html`.
-
-### Sudah memakai data asli — tidak perlu diubah
-
-| Bagian | Sumber |
+| Halaman | Untuk siapa |
 |---|---|
-| Harga 4 varian (95 / 130 / 125 / 125 rb) | price list resmi Keetha |
-| "25 potong · Reguler Size" | foto price list (tray 5×5) |
-| Foto produk Dark, Matcha, Hazelnut, Caramel | price list resmi |
-| Sertifikat halal ID35110085053771126 | sertifikat BPJPH 23 Nov 2026 |
-| Pelaku usaha KITA TERBAIK ABADI | sertifikat BPJPH |
-| Alamat Perumahan Gunung Batu E11, Sumbersari, Jember 68121 | sertifikat BPJPH |
-| "Brand cokelat premium pertama di Jember", kutipan "Lo mah enak.", promo 12.12 | Instagram @keethachocolate.id |
+| `index.html`, `memories.html`, `jurnal-*.html`, `privasi.html` (versi Inggris di `en/`) | Pengunjung |
+| `bayar.html` | Pembeli: QRIS dengan nominal terisi, atau tunai di outlet. Terbuka otomatis setelah pesanan dibuat |
+| `akun.html` | Pembeli: tulis ucapan, riwayat pembelian, poin |
+| `kenangan.html` | Penerima: halaman yang dibuka QR |
+| `admin.html` | Tim Keetha |
+| `kartu.html` | Tim Keetha: cetak kartu QR |
 
-### Masih placeholder — wajib diganti
+## Mencoba tanpa backend (mode contoh)
+Selama `GAS_URL` kosong, semua halaman memakai data contoh di browser masing-masing.
 
-| Bagian | Isi sekarang |
+| Peran | Masuk dengan |
 |---|---|
-| Nomor WhatsApp | `+62 812-3456-7890` |
-| Email | `halo@keethachocolate.com` |
-| Jam buka | `10.00 – 21.00 WIB` |
-| Link TikTok | `#` |
-| URL Blog (Blogger) | `keethachocolate.blogspot.com` |
-| Rating & "500+ box" | angka contoh |
-| Testimoni (3 orang) | ditulis sebagai contoh |
-| FAQ masa simpan & metode pembayaran | jawaban umum |
+| Admin | kata sandi `keetha-contoh` |
+| Pembeli | nomor `0812-0000-0001`, PIN `123456` |
+| Penerima | nomor `0812-0000-0002` |
 
-### Perlu dicek sekali
+**Jangan umumkan website ke publik sebelum `GAS_URL` diisi**, karena pesanan di mode contoh tidak sampai ke Keetha dan pengunjung melihat akun contoh.
 
-- **Pin peta.** Iframe peta memakai pencarian `Keetha Chocolate, Perumahan Gunung Batu E11,
-  Sumbersari, Jember`. Buka halaman dan pastikan pin-nya benar. Kalau meleset, ganti isi
-  `src` pada iframe di bagian Butik dengan URL embed dari Google Maps
-  (*Share → Embed a map → Copy HTML*). Tombol "Buka di Google Maps" sudah memakai
-  link `share.google` milik kamu.
-- **Badge "Paling Populer".** Sengaja tidak dipasang karena saya tidak tahu varian terlaris.
-  Kalau mau menambahkan, salin pola badge yang ada di blok Hampers.
+## 1. Pasang di GitHub Pages
+Unggah semua isi folder ke root repository, lalu Settings > Pages > Deploy from a branch > `main` / root.
 
-## 6. Mengubah tampilan
+## 2. Pasang domain dan SEO
+Domain boleh diputuskan belakangan. Setelah backend terpasang, semuanya diatur dari **Portal admin > Setelan > SEO dan domain**.
 
-`styles.css` adalah file hasil build. Kalau hanya mengubah warna atau ukuran,
-edit langsung bagian **"Keetha design system"** di dalamnya — aman.
+1. Arahkan DNS. `www`: CNAME ke `<akun>.github.io`. Tanpa www: empat A record `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
+2. Isi domain, judul, dan deskripsi, lalu pilih salah satu:
+   - **Simpan dan terapkan ke website**: portal menulis langsung ke repo GitHub dalam satu commit. Butuh nama repo dan fine-grained token dengan izin *Contents: Read and write* untuk repo itu saja.
+   - **Unduh berkas siap unggah (.zip)**: unggah isinya ke repo, timpa berkas lama.
+3. Nyalakan **Pasang domain di GitHub Pages** (berkas `CNAME`) hanya setelah DNS diarahkan.
+4. Daftarkan domain di Google Search Console, tempel kode verifikasinya, terapkan lagi, lalu kirim `sitemap.xml`.
 
-Kalau menambah **class Tailwind baru** di `index.html`, class itu perlu dikompilasi:
+Penerapan ini mengganti domain di semua halaman, `sitemap.xml`, `robots.txt`, dan `SITE_URL` di `js/config.js`. Google tetap menentukan sendiri kapan dan di urutan berapa halaman muncul.
 
-```bash
-npm install
-npm run build        # menulis ulang styles.css
-```
+**Domain harus final sebelum kartu dicetak**, karena alamatnya tertanam di QR.
 
-File sumbernya: `src/keetha.css` (design system) dan `tailwind.config.js`.
+## 3. Pasang backend
+1. Buat Google Sheets baru di akun Google milik Keetha.
+2. Ekstensi > Apps Script. Buat dua berkas, `Kode.gs` dan `Logika.gs`, tempel isinya dari folder `backend/`.
+3. Pilih fungsi `siapkan`, klik Jalankan, beri izin. **Kata sandi admin muncul sekali di Log eksekusi, catat.**
+4. Terapkan > Deployment baru > Aplikasi web. Jalankan sebagai: Saya. Akses: Siapa saja.
+5. Salin URL `/exec` ke `GAS_URL` di `js/config.js`.
+6. Isi Setelan (bagian 4 di bawah).
+7. Uji satu putaran: pesan, bayar, tandai lunas, masuk akun, tulis ucapan dengan foto dan video, buka dari HP lain.
 
-### Tema terang / gelap
+**Memperbarui dari versi sebelumnya:** tempel ulang kedua berkas, jalankan `siapkan` sekali lagi (kolom dan tab baru ditambahkan, data lama tetap), lalu Kelola deployment > Edit > Versi baru.
 
-Halaman berganti-ganti latar supaya ada ruang napas. Section dengan class
-`theme-light` memakai latar krem dan teks gelap; tanpa class itu, section memakai
-latar gelap. Warnanya diatur lewat token CSS (`--surface`, `--fg`, `--card-bg`, dst.),
-jadi untuk mengubah satu section cukup tambah atau hapus `theme-light` pada tag
-`<section>`-nya — isinya ikut menyesuaikan sendiri.
+Lupa sandi admin? Jalankan fungsi `gantiSandiAdmin` di editor.
+Habis mengedit Sheets langsung? Jalankan `bersihkanCache` supaya perubahannya langsung terbaca.
 
-Urutan saat ini: Hero gelap → Masalah terang → Cerita gelap (latar foto) →
-Keunggulan terang → Halal gelap → Harga terang → Testimoni gelap (latar foto) →
-Butik terang → Form gelap → FAQ terang → CTA gelap → Footer gelap.
-
-### Palet brand
-
-| Nama | Hex | Pakai untuk |
-|---|---|---|
-| Ink | `#140407` | latar utama |
-| Wine | `#4E0A14` | latar sekunder |
-| Ruby | `#8A1526` | aksen, kartu |
-| Gold | `#C8A04B` | CTA, garis, aksen |
-| Gold light | `#F0DBA4` | teks di atas emas |
-| Cream | `#F7F1E6` | teks utama |
-| Matcha | `#8FA85C` | aksen varian matcha |
-
----
-
-## 7. Catatan tentang gambar
-
-Foto butik dan tekstur di `assets/` diambil dari grid Instagram `@keethachocolate.id`, jadi
-**resolusinya terbatas** (sekitar 558 px). Untuk hasil terbaik, ganti dengan
-file asli dari fotografer — cukup timpa file dengan nama yang sama.
-
-Ukuran yang disarankan:
-
-| File | Ukuran ideal |
+## 4. Setelan pertama kali
+| Bagian | Yang diisi |
 |---|---|
-| `store.jpg` | 1600 × 1100 |
-| `nama-macro.jpg`, `texture.jpg`, `duo-trays.jpg`, `gift.jpg` | 1200 × 960 |
-| `packaging.jpg`, `box-hands.jpg`, `signage.jpg` | 1200 × 900 |
+| Harga dan diskon | Harga cokelat, biaya kartu Memories (awal Rp 10.000 per ucapan), diskon khusus website (awal mati) |
+| Pembayaran | QRIS dan tunai, sumber QRIS, batas waktu bayar, info outlet |
+| Notifikasi | Token Fonnte, nomor WA admin, email admin, kejadian yang dikirim |
+| Poin dan hadiah | Periode, pembagian poin, poin ganda, cara klaim, masa hangus, hadiah, stok, voucher |
+| Memories | Masa berlaku dan masa tenggang |
+| SEO dan domain | Lihat bagian 2 |
 
-Khusus `prod-dark.jpg`, `prod-matcha.jpg`, `prod-hazelnut.jpg`, `prod-caramel.jpg`:
-ini dipotong dari file price list resmi, kualitasnya sudah bagus. Kalau punya file
-aslinya, ukuran ideal 1200 × 900.
+**QRIS, dua pilihan**
+- **QRIS toko**: unggah gambar QRIS milik Keetha. Sistem menyisipkan nominal ke tiap pesanan. Uang masuk ke merchant yang sama, tapi lunasnya dicocokkan manual. Sebelum dipakai pembeli, coba QR Rp 1.000 dari dua aplikasi berbeda, karena belum tentu semua aplikasi dan penyedia menerimanya.
+- **Midtrans**: lunas otomatis. Butuh akun merchant aktif. Uji dulu dengan kunci sandbox dan "Mode produksi" mati.
 
-Kotak cokelat 3D di hero **bukan foto** — dibuat dengan CSS 3D transform,
-jadi tajam di semua ukuran layar dan bereaksi terhadap gerakan kursor.
+**Notifikasi.** Lonceng di portal mencatat semuanya. WhatsApp dikirim lewat Fonnte dan email lewat akun Google pemasang. Pengiriman dicoba tiga kali, hasilnya terlihat di Riwayat kirim. Akun Gmail biasa dibatasi 100 penerima email per hari.
 
----
+Semua kunci (Fonnte, Midtrans, GitHub) disimpan di Script Properties dan hanya tampil tersamar.
 
-## 8. Catatan teknis
+## 5. Kerja harian tim
+1. Pesanan dari website muncul di tab **Pesanan** bersama bunyi, lonceng, WhatsApp, dan email. Pesanan dari outlet dicatat lewat **Catat pesanan**.
+2. Status **Perlu dicek** berarti pembeli mengaku sudah membayar. Cocokkan dengan mutasi, lalu klik **Tandai lunas**. Sistem membuat akun (bila pembeli baru), memberi poin, dan membuka jatah kartu.
+3. Pembeli dari website bisa membuat PIN sendiri di halaman pembayarannya. Untuk pesanan yang dicatat manual, klik **Kirim lewat WhatsApp** untuk mengirim nomor, PIN, dan tautan masuk.
+4. Masukkan kartu QR ke kotak. Kartunya sama untuk semua pesanan, jadi bisa dicetak banyak sekaligus dari `kartu.html`. Nyalakan "Grafis latar belakang" saat mencetak.
+5. Tab **Kontak** berisi database nomor pengirim dan penerima, bisa disaring dan diunduh sebagai CSV. Kirim promo hanya ke nomor bertanda **Setuju promo**.
 
-- Tailwind dikompilasi jadi **± 25 KB CSS**, bukan Play CDN (± 380 KB JS).
-  Halaman tampil instan, tanpa flash dan tanpa warning console.
-- Font di-host sendiri (± 117 KB, variable font) — tidak ada permintaan ke
-  Google Fonts, jadi lebih cepat dan lebih privat.
-- Semua animasi otomatis nonaktif untuk pengguna dengan
-  `prefers-reduced-motion`.
-- Tidak ada build step wajib untuk deploy — cukup upload file apa adanya.
+## 6. Mengubah teks
+- Halaman biasa: ubah berkas Indonesia **dan** pasangannya di `en/`.
+- Akun, pembayaran, penerima, keranjang: di folder `js/`, ditulis `t('Indonesia', 'English')`.
+- Template ucapan: isi di `js/ucapan.js`, warna di `ucapan.css`, daftar nama di `Logika.gs`.
+- `js/logika.js` adalah salinan `backend/Logika.gs` untuk mode contoh. Ubah keduanya bersamaan.
+
+## 7. Batas yang perlu diketahui
+- Ucapan dibuka hanya dengan nomor WhatsApp penerima. Siapa pun yang tahu nomornya bisa membukanya.
+- Nomor WhatsApp tidak diverifikasi dengan OTP.
+- Bukti pembayaran dihapus otomatis setelah 90 hari.
+- Pesanan yang lewat batas bayar dibatalkan otomatis oleh pemicu lima menitan.
+- Video disimpan di Google Drive dan bisa dibuka lewat tautannya. Maksimal 20 MB per video. Kuota Drive gratis 15 GB.
