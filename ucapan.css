@@ -1,0 +1,42 @@
+/* Enam template ucapan. Tambah template baru: beri warna di sini, isi di js/ucapan.js, dan namanya di daftar TEMPLATE pada Logika.gs. */
+.kn{--dasar:#351d13;--teks:#f6ead6;--aksen:#e0b768;position:relative;isolation:isolate;overflow:hidden;min-height:100%;background:var(--dasar);color:var(--teks);display:flex;flex-direction:column;align-items:center;text-align:center;padding:64px 24px 36px;font-family:var(--isi)}
+.kn-partikel{position:absolute;inset:0 0 auto;width:100%;z-index:-1;pointer-events:none}
+.kn-hias{color:var(--aksen);width:120px;display:grid;place-items:center;margin-bottom:18px}.kn-hias svg{width:100%;overflow:visible}
+.kn-judul{font:500 clamp(2.2rem,9.4vw,3.6rem)/1.04 var(--judul);color:var(--aksen);max-width:14ch;overflow-wrap:anywhere;text-wrap:balance;letter-spacing:-.01em}
+.kn-foto{width:min(100%,440px);margin:30px 0 0}.kn-foto img{width:100%;display:block;object-fit:cover}
+.kn-pesan{font:italic 500 clamp(1.32rem,4.8vw,1.7rem)/1.46 var(--judul);max-width:30rem;margin-top:30px;white-space:pre-wrap;overflow-wrap:anywhere}
+.kn-pesan span{animation:kn-kata .7s cubic-bezier(.22,.7,.2,1) both;display:inline-block}
+@keyframes kn-kata{from{opacity:0;transform:translateY(.45em)}}
+.kn-dari{margin-top:22px;font-weight:600;overflow-wrap:anywhere}
+.kn-video{width:min(100%,440px);aspect-ratio:3/4;margin-top:32px;border-radius:12px;overflow:hidden;background:#140b07}
+.kn-video video,.kn-video iframe{width:100%;height:100%;border:0;display:block;object-fit:contain}
+.kn-akhir{margin-top:auto;padding-top:52px;font-size:.86rem;opacity:.78;line-height:2}.kn-akhir a{display:block;font-weight:650;color:inherit;text-underline-offset:.3em}
+.kn:not(.ringkas)>:not(.kn-partikel){animation:kn-naik .9s cubic-bezier(.22,.7,.2,1) both}
+.kn:not(.ringkas)>.kn-judul{animation-delay:.14s}.kn:not(.ringkas)>.kn-foto{animation-delay:.3s}.kn:not(.ringkas)>.kn-dari,.kn:not(.ringkas)>.kn-video,.kn:not(.ringkas)>.kn-akhir{animation-delay:.7s}
+@keyframes kn-naik{from{opacity:0;transform:translateY(26px)}}
+
+.t-klasik .kn-foto{background:#f7ead0;padding:10px 10px 38px;transform:rotate(-1.6deg);box-shadow:0 24px 40px -20px #000}.t-klasik .kn-foto img{max-height:62vh}
+.t-klasik .kn-hias{width:52px}
+.t-ulang-tahun{--dasar:#4a1520;--teks:#fbf1e4}
+.t-ulang-tahun .kn-foto{width:min(76%,310px);position:relative}.t-ulang-tahun .kn-foto img{aspect-ratio:1;border-radius:50%}
+.t-ulang-tahun .kn-foto::before{content:'';position:absolute;inset:-14px;border:1.5px dashed var(--aksen);border-radius:50%;animation:kn-putar 40s linear infinite}
+.t-cinta{--dasar:#f7e4dd;--teks:#4a1520;--aksen:#9c2a3e}
+.t-cinta .kn-foto{width:min(84%,340px)}.t-cinta .kn-foto img{aspect-ratio:4/5;border-radius:999px 999px 10px 10px}
+.t-terima-kasih{--dasar:#fbf6ec;--teks:#3b241a;--aksen:#85591c}
+.t-terima-kasih .kn-foto{order:-1;width:calc(100% + 48px);max-width:none;margin:-64px -24px 26px}.t-terima-kasih .kn-foto img{aspect-ratio:5/4;max-height:56vh;border-radius:0 0 50% 50%/0 0 14% 14%}
+.t-hari-raya{--dasar:#12372f;--teks:#f4ecd8}.t-hari-raya .kn-hias{margin-top:-64px;margin-bottom:22px}
+.t-hari-raya .kn-foto{width:min(82%,330px)}
+.t-hari-raya .kn-foto img{aspect-ratio:4/5;border-radius:50% 50% 8px 8px/24% 24% 8px 8px}
+.t-selamat{--dasar:#dcb25f;--teks:#36100f;--aksen:#4a1520}
+.t-selamat .kn-foto{padding:8px;border:1.5px solid var(--aksen);border-radius:16px}.t-selamat .kn-foto img{aspect-ratio:4/3;border-radius:10px}
+
+.kn .gores{stroke-dasharray:1;animation:kn-gores 1.8s .2s ease-out both}.kn .gores.d2{animation-delay:1s}
+@keyframes kn-gores{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.kn .api,.kn .nyala{transform-box:fill-box;transform-origin:50% 100%;animation:kn-api 1.5s ease-in-out infinite alternate}
+@keyframes kn-api{0%{transform:scale(1,.94) rotate(-3deg)}50%{transform:scale(.92,1.08) rotate(2deg)}100%{transform:scale(1.04,.98) rotate(-1deg)}}
+.kn .ayun{transform-origin:60px 0;animation:kn-ayun 3.6s ease-in-out infinite alternate}@keyframes kn-ayun{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.kn .pancar{transform-origin:60px 45px;animation:kn-putar 24s linear infinite}@keyframes kn-putar{to{transform:rotate(1turn)}}
+
+.ringkas{padding:38px 16px 20px}.ringkas .kn-hias{width:74px;margin-bottom:12px}.ringkas.t-klasik .kn-hias{width:38px}.ringkas .kn-judul{font-size:1.7rem}.ringkas .kn-pesan{font-size:1.06rem;margin-top:18px}.ringkas .kn-foto{margin-top:20px}
+.ringkas .kn-dari{font-size:.86rem;margin-top:14px}.ringkas .kn-akhir{font-size:.74rem;padding-top:26px}.ringkas.t-klasik .kn-foto{padding:6px 6px 22px}.ringkas.t-terima-kasih .kn-foto{margin:-38px -16px 18px;width:calc(100% + 32px)}.ringkas.t-hari-raya .kn-hias{margin-top:-38px}
+@media(prefers-reduced-motion:reduce){.kn *,.kn{animation:none!important}}
